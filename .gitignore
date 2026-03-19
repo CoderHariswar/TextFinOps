@@ -1,0 +1,47 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+backend/.venv/
+backend/venv/
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Build / runtime artifacts
+uploads/**
+!uploads/
+!uploads/.gitkeep
+!uploads/invoice/
+!uploads/invoice/.gitkeep
+!uploads/weighbridge/
+!uploads/weighbridge/.gitkeep
+backend/uploads/**
+!backend/uploads/
+!backend/uploads/.gitkeep
+*.log
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Docker
+*.pid
+*.seed
